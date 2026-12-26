@@ -1,0 +1,43 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+/.gradle/
+/Assets/AssetStoreTools*/
+
+# IDE
+.vs/
+.vsconfig
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+*.pidb
+*.opendb
+*.VC.db
+*.csproj.user
+
+# Android and local credentials
+*.apk
+*.aab
+*.keystore
+*.jks
+*.pfx
+local.properties
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
